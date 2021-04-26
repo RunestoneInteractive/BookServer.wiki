@@ -52,3 +52,14 @@ The code lacks a good big-picture overview of the project. Here's a place to ske
 
 
 TODO: currently, only web2py can create a new account, recover passwords, etc. Is this the plan?
+- I think that is fine initially.  But I do have a project that a student group may pick up for the summer that would modify the registration process slightly but would I think make it more clear.
+
+1. Register for an account on Runestone
+2. Are you an instructor?
+   a. Give us more information to verify that you are. 
+   a. What course do you want to create? 
+3. Are you a student?
+   a. What course do you want to register for? 
+
+The page to select the course will be much more user friendly and organized that just giving a list of values to type into a registration field.
+

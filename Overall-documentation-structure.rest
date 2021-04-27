@@ -15,6 +15,24 @@ The code lacks a good big-picture overview of the project. Here's a place to ske
 
 - (TOC in index.rst) Design overview
 
+  - (routing/toctree) Endpoints
+
+    - How routing works 
+      
+      - overview of a request for a page
+      - overview of an api call
+
+    - (schema.py) Pydantic to validate/convert from HTTP params to Python vars / database access
+    - How Runestone Components interacts with endpoints
+
+      - (routine/books.py) Book routing/interaction with a book built with Runestone Components.
+      - (routing/assessment.py) Loading data into Runestone Components
+      - (routing/rslogging.py) Storing data from Runestone Components
+
+  - Security
+    
+    - (routers/auth.py) Shared authentication -- same password, different cookies. (Does this belong in another section?)
+
   - (db.py?) Database
 
     - Why sqlalchemy.
@@ -27,17 +45,8 @@ The code lacks a good big-picture overview of the project. Here's a place to ske
     - (models.py) web2py instructor interface and this app share the database; each "owns" different tables
 
       - (alembic/) Migration strategy
-      - (routers/auth.py) Shared authentication -- same password, different cookies. (Does this belong in another section?)
+      
 
-  - (routing/toctree) Endpoints
-
-    - How routing works
-    - (schema.py) Pydantic to validate/convert from HTTP params to Python vars / database access
-    - How Runestone Components interacts with endpoints
-
-      - (routine/books.py) Book routing/interaction with a book built with Runestone Components.
-      - (routing/assessment.py) Loading data into Runestone Components
-      - (routing/rslogging.py) Storing data from Runestone Components
 
 - Testing
 

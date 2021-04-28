@@ -18,9 +18,8 @@ User Docs
 To make this happen:
 
 - The bookserver should depend on Runestone Components, since it makes little sense to have a server without books. Or, I suppose we could post pre-built versions of each book? (But this sounds like extra work that needs to be automated.)
-- The default install should use sqlite by default, so it's easy to spin up a server without configuring Postgres.
+- The default install should use sqlite by default, so it's easy to spin up a server without configuring Postgres. (Already done.)
 - On startup, the bookserver should scan for books and add a default entry to the courses table for any new books it finds. Or, the web GUI should insert entries into courses after downloading a book.
-- Define a simple ``__main__.py`` that runs the server.
 
 
 Developer Docs

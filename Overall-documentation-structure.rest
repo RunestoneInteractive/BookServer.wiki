@@ -1,14 +1,26 @@
 User Docs
 =========
-- Basic installation instructions. Ideally, a user can pip install the Bookserver, then download/unzip zip files for a book and go.
+- Basic installation instructions:
 
-  - The bookserver should depend on Runestone Components, since it makes little sense to have a server without books. Or, I suppose we could post pre-built versions of each book? (But this sounds like extra work that needs to be automated.)
-  - We should provide some more sensible location for books -- perhaps in `Pathlib.path.home() <https://docs.python.org/3/library/pathlib.html#pathlib.Path.home>`_\ ``/Runestone/books``?
-  - The default install should use sqlite by default, so it's easy to spin up a server without configuring Postgres.
-  - We should also offer a Docker image using Postgres for more advanced users.
+  - pip install the Bookserver
+  - Download/unzip zip files for a book. (It would be nice if there's web-based way to do this automatically -- log in as admin, then have a "install book" GUI)
+  - Run the server.
 
-- Point to docs for students, instructors, and book authors
-- Provide some additional instructions for managing the server. (What do we have written on this? What are the most common problems? A FAQ would be great.)
+- Advanced installation instructions:
+
+  - Run from a Docker image, which includes Postgres, celery, etc.
+
+- Next steps
+
+  - Point to docs for students, instructors, and book authors
+  - Provide some additional instructions for managing the server. (What do we have written on this? What are the most common problems? A FAQ would be great.)
+
+To make this happen:
+
+- The bookserver should depend on Runestone Components, since it makes little sense to have a server without books. Or, I suppose we could post pre-built versions of each book? (But this sounds like extra work that needs to be automated.)
+- The default install should use sqlite by default, so it's easy to spin up a server without configuring Postgres.
+- On startup, the bookserver should scan for books and add a default entry to the courses table for any new books it finds. Or, the web GUI should insert entries into courses after downloading a book.
+- Define a simple ``__main__.py`` that runs the server.
 
 
 Developer Docs

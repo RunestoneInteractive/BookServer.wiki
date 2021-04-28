@@ -3,7 +3,7 @@ User Docs
 - Basic installation instructions:
 
   - pip install the Bookserver
-  - Download/unzip zip files for a book. (It would be nice if there's web-based way to do this automatically -- log in as admin, then have a "install book" GUI)
+  - Download/unzip zip files for a book. (It would be nice if there's web-based way to do this automatically -- log in as admin, then have a "install book" GUI) (**Brad**) This is part of the long-term-ish vision of making Runestone more like readthedocs.  You add a book by adding its repo on github.  Webhooks will ensure that pushes to the repo result in rebuilds.
   - Run the server.
 
 - Advanced installation instructions:
